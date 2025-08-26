@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ana Alisado Brasileño | Menorca</title>
+  <meta name="description" content="Alisado Brasileño natural y tratamientos de hidratación en Menorca. Reserva tu cita por WhatsApp o teléfono." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f7f7f5;          /* fondo claro y suave */
+      --ink:#1f2937;         /* texto principal */
+      --sub:#6b7280;         /* texto secundario */
+      --brand:#111827;       /* acento sutil oscuro */
+      --card:#ffffff;        /* tarjetas */
+      --line:#e5e7eb;        /* líneas divisorias */
+      --shadow:0 10px 30px rgba(0,0,0,.04);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial; color:var(--ink); background:var(--bg);}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+
+    /* Layout base */
+    .container{max-width:1040px;margin:0 auto;padding:0 20px}
+
+    header{position:sticky;top:0;z-index:50;background:rgba(247,247,245,.85);backdrop-filter: blur(8px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:600}
+    .brand img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+    .navlinks{display:flex;gap:18px}
+    .navlinks a{font-size:.95rem;color:var(--sub)}
+    .navlinks a:hover{color:var(--ink)}
+
+    /* Hero */
+    .hero{padding:64px 0 40px}
+    .hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+    .hero h1{font-size:clamp(28px,4vw,44px);line-height:1.1;margin:0 0 12px}
+    .hero p{color:var(--sub);margin:0 0 22px}
+    .tag{display:inline-block;background:#111827;color:#fff;padding:6px 10px;border-radius:999px;font-size:.8rem;letter-spacing:.02em}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+    .btn{padding:12px 16px;border-radius:12px;border:1px solid var(--ink);background:var(--ink);color:#fff;font-weight:600}
+    .btn.secondary{background:transparent;color:var(--ink)}
+    .card-hero{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px}
+
+    /* Servicios */
+    section{padding:52px 0;border-top:1px solid var(--line)}
+    h2{font-size:clamp(22px,3vw,30px);margin:0 0 8px}
+    .muted{color:var(--sub);margin:0 0 26px}
+    .grid{display:grid;gap:18px}
+    .grid.services{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+    .service{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+    .service h3{margin:0 0 6px;font-size:1.05rem}
+    .service p{margin:0;color:var(--sub)}
+
+    /* Llamado simple */
+    .callout{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;gap:16px;align-items:center;justify-content:space-between;box-shadow:var(--shadow)}
+    .callout p{margin:0;color:var(--sub)}
+
+    /* Footer */
+    footer{padding:34px 0;border-top:1px solid var(--line);color:var(--sub)}
+
+    /* Responsive */
+    @media (max-width:860px){
+      .hero-inner{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#inicio" aria-label="Ana Alisado Brasileño - inicio">
+        <img src="mae.jpg" alt="Perfil Ana Alisado Brasileño" />
+        <span>Ana Alisado Brasileño</span>
+      </a>
+      <nav class="navlinks">
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+        <a href="https://www.instagram.com/anacabellsamenorca" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio" class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <span class="tag">Menorca • Experta en alisado</span>
+          <h1>Alisado Brasileño natural con resultados duraderos</h1>
+          <p>
+            Especialista en <strong>Alisado Brasileño Natural</strong>, hidratación profunda y
+            control de frizz. Un acabado brillante y suave, pensado para todo tipo de cabello.
+          </p>
+          <div class="cta">
+            <a class="btn" href="https://wa.me/346514381255?text=Hola%20Ana,%20quiero%20reservar%20una%20cita%20para%20alisado" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+            <a class="btn secondary" href="tel:+346514381255">Llamar: 651 43 81 55</a>
+          </div>
+        </div>                    
+        <div class="card-hero">         
+          <img src= 
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios">
+      <h2>Servicios</h2>
+      <p class="muted">Tratamientos pensados para cuidar tu cabello y tu rutina.</p>
+      <div class="grid services">
+        <article class="service">
+          <h3>Alisado Brasileño</h3>
+          <p>Reducción del volumen y frizz con brillo espejo. Resultados que se notan desde el primer día.</p>
+        </article>
+        <article class="service">
+          <h3>Hidratación Profunda</h3>
+          <p>Tratamiento nutritivo para recuperar suavidad y movimiento.</p>
+        </article>
+        <article class="service">
+          <h3>Mantenimiento</h3>
+          <p>Revisión y cuidado para prolongar el efecto del alisado.</p>
+        </article>
+        <article class="service">
+          <h3>Asesoría Personalizada</h3>
+          <p>Recomendaciones según tu tipo de cabello y objetivo.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CITA RAPIDA -->
+    <section id="contacto">
+      <div class="callout">
+        <div>
+          <h2>Agenda tu cita</h2>
+          <p>Atención por WhatsApp o teléfono. Respuesta rápida.</p>
+        </div>
+        <div class="cta">
+          <a class="btn" href="https://wa.me/346514381255?text=Hola%20Ana,%20me%20gustaría%20agendar%20una%20cita" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn secondary" href="tel:+346514381255"> 651 43 81 55</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <small>© Ana Alisado Brasileño · Menorca · <a href="https://www.instagram.com/anacabellsamenorca" target="_blank" rel="noopener">@anacabellsamenorca</a></small>
+    </div>
+  </footer>
+</body>
+</html>
